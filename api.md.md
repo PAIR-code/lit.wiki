@@ -72,7 +72,7 @@ https://github.com/PAIR-code/lit/tree/main/lit_nlp/examples
 
 ## Datasets
 
-Datasets ([`Dataset`](../lit_nlp/api/dataset.py)) are
+Datasets ([`Dataset`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/dataset.py)) are
 just a list of examples, with associated type information following LIT's
 [type system](#type-system).
 
@@ -86,7 +86,7 @@ memory on your backend server and can be displayed in the browser.
 NOTE: See the [FAQ](./faq.md) for more details on dataset size limitations.
 
 Implementations should subclass
-[`Dataset`](../lit_nlp/api/dataset.py). Usually this
+[`Dataset`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/dataset.py). Usually this
 is just a few lines of code - for example, the following is a complete
 implementation for the [MultiNLI](https://cims.nyu.edu/~sbowman/multinli/)
 dataset:
@@ -165,7 +165,7 @@ a `"text"` input via `Dataset.remap({"document":
 
 ## Models
 
-Models ([`Model`](../lit_nlp/api/model.py)) are
+Models ([`Model`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/model.py)) are
 functions which take inputs and produce outputs, with associated type
 information following LIT's [type system](#type-system). The core API consists
 of three methods:
@@ -179,7 +179,7 @@ of three methods:
     matching `output_spec()`.
 
 Implementations should subclass
-[`Model`](../lit_nlp/api/model.py). An example for
+[`Model`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/model.py). An example for
 [MultiNLI](https://cims.nyu.edu/~sbowman/multinli/) might look something like:
 
 ```py
@@ -225,7 +225,7 @@ simply override the `predict()` function directly and handle large inputs
 accordingly.
 
 Note: there are a few additional methods in the model API - see
-[`Model`](../lit_nlp/api/model.py) for details.
+[`Model`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/model.py) for details.
 
 If your model is served over RPC, consider using the
 [`BatchedRemoteModel`](https://source.corp.google.com/piper///depot/google3/third_party/py/lit_nlp/api/model.py?q=symbol:BatchedRemoteModel)
@@ -321,16 +321,16 @@ aids like [UMAP](https://umap-learn.readthedocs.io/en/latest/), and
 counterfactual generator plug-ins.
 
 Most such components implement the
-[`Interpreter`](../lit_nlp/api/components.py) API.
+[`Interpreter`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/components.py) API.
 Conceptually, this is any function that takes a set of datapoints and a model,
 and produces some output.[^identity-component] For example,
-[local gradient-based salience (GradientNorm)](../lit_nlp/components/gradient_maps.py)
+[local gradient-based salience (GradientNorm)](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/gradient_maps.py)
 processes the `TokenGradients` and `Tokens` returned by a model and produces a
 list of scores for each token. The Integrated Gradients saliency method
 additionally requires a `TokenEmbeddings` input and corresponding output, as
 well as a label field `Target` to pin the gradient target to the same class as
 an input and corresponding output. See the
-[GLUE models class](../lit_nlp/examples/models/glue_models.py)
+[GLUE models class](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/models/glue_models.py)
 for an example of these spec requirements.
 
 The core API involves implementing the `run()` method:
@@ -360,7 +360,7 @@ Interpreters are also responsible for verifying compatibility by reading the
 model and dataset specs; these are also used to determine what fields to operate
 on. A typical implementation just loops over the relevant specs. For example,
 for
-[simple gradient-based salience](../lit_nlp/components/gradient_maps.py)
+[simple gradient-based salience](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/gradient_maps.py)
 we might have:
 
 ```python
@@ -406,7 +406,7 @@ between fields, and multiple outputs can be easily supported in a loop.
 ### Metrics
 
 For metrics, the
-[`SimpleMetrics`](../lit_nlp/components/metrics.py)
+[`SimpleMetrics`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/metrics.py)
 class implements the spec-matching and input-unpacking logic to satisfy the
 general `Interpreter` API. A subclass of `SimpleMetrics` should implement an
 `is_compatible()` method and a `compute()` method, which is called on compatible
@@ -478,11 +478,11 @@ from batched requests.
 
 As with other interpreter components, a generator can take custom arguments
 through `config`, such as the list of substitutions for the
-[word replacer](../lit_nlp/components/word_replacer.py).
+[word replacer](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/word_replacer.py).
 
 #### Backtranslator Generator
 
-The [backtranslator](../lit_nlp/components/backtranslator.py)
+The [backtranslator](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/backtranslator.py)
 generator translates text segment inputs into foreign languages and back to the
 source language in order to create paraphrases.
 It relies on the Google Cloud Translate API to perform those translations.
@@ -525,7 +525,7 @@ which can be useful if
 [running outside of the LIT UI](#using-components-outside-lit).
 
 The following [types](#available-types) are supported (see
-[interpreter_controls.ts](../lit_nlp/client/elements/interpreter_controls.ts)):
+[interpreter_controls.ts](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/elements/interpreter_controls.ts)):
 *   `Scalar`, which creates a slider for setting a numeric option. You can
     specify the `min_val`, `max_val`, `default`, and `step`, values for the
     slider through arguments to the `Scalar` constructor.
@@ -657,7 +657,7 @@ for which example predictions might be:
 ```
 
 _For a more detailed example, see the
-[examples](../lit_nlp/examples)._
+[examples](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples)._
 
 LIT components use this spec to find and operate on relevant fields, as well as
 to access metadata like label vocabularies. For example, the multiclass metrics
@@ -677,9 +677,9 @@ The actual spec types, such as `MulticlassLabel`, are simple dataclasses (built
 using [`attr.s`](https://www.attrs.org/en/stable/). They are defined in Python,
 but are available in the [TypeScript client](client.md) as well.
 
-[`utils.find_spec_keys()`](../lit_nlp/lib/utils.py)
+[`utils.find_spec_keys()`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/lib/utils.py)
 (Python) and
-[`findSpecKeys()`](../lit_nlp/client/lib/utils.ts)
+[`findSpecKeys()`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/lib/utils.ts)
 (TypeScript) are commonly used to interact with a full spec and identify fields
 of interest. These recognize subclasses: for example,
 `utils.find_spec_keys(spec, Scalar)` will also match any `RegressionScore`
@@ -688,7 +688,7 @@ fields.
 ### Available types
 
 The full set of spec types is defined in
-[types.py](../lit_nlp/api/types.py), and summarized
+[types.py](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/types.py), and summarized
 in the table below.
 
 _Note: bracket syntax like `<float>[num_tokens]` refers to the shapes of NumPy
@@ -726,14 +726,14 @@ Name                      | Description                                         
 `AttentionHeads`          | Attention heads, grouped by layer.                                                                                                                                    | `<float>[num_heads, num_tokens, num_tokens]`
 
 Values can be plain data, NumPy arrays, or custom dataclasses - see
-[dtypes.py](../lit_nlp/api/dtypes.py) and
-[serialize.py](../lit_nlp/api/serialize.py) for
+[dtypes.py](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/dtypes.py) and
+[serialize.py](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/serialize.py) for
 further detail.
 
 ### Conventions
 
 The semantics of each type are defined individually, and documented in
-[types.py](../lit_nlp/api/types.py); however, there
+[types.py](https://github.com/PAIR-code/lit/blob/main/lit_nlp/api/types.py); however, there
 are a few conventions we try to follow:
 
 *   The `align=` attribute references another field in the same spec: for
@@ -750,7 +750,7 @@ are a few conventions we try to follow:
 *   A field that appears in _both_ the model's input and output spec is assumed
     to represent the same value. This pattern is used for model-based input
     manipulation. For example, a
-    [language model](../lit_nlp/examples/models/pretrained_lms.py)
+    [language model](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/models/pretrained_lms.py)
     might output `'tokens': lit_types.Tokens(...)`, and accept as (optional)
     input `'tokens': lit_types.Tokens(required=False, ...)`. An interpretability
     component could take output from the former, swap one or more tokens (e.g.
@@ -771,7 +771,7 @@ to `dev_server.Server()`. These include:
     save/load datapoints) which you may not want to expose to untrusted users.
 
 For detailed documentation, see
-[server_flags.py](../lit_nlp/server_flags.py).
+[server_flags.py](https://github.com/PAIR-code/lit/blob/main/lit_nlp/server_flags.py).
 
 Most Python components (such as `Model`, `Dataset`, and `Interpreter`) also have
 a `description()` method which can be used to specify a human-readable
@@ -783,9 +783,9 @@ Along with `models`, `datasets`, `generators`, and `interpreters`, you can also
 specify custom layouts from Python. These should be an instance of the
 `dtypes.LitComponentLayout` dataclass, which has the same structure as the
 layouts defined in
-[layouts.ts](../lit_nlp/client/default/layouts.ts).
+[layouts.ts](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/default/layouts.ts).
 For example usage, see
-[coref_demo.py](../lit_nlp/examples/coref/coref_demo.py).
+[coref_demo.py](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/coref/coref_demo.py).
 
 Note: if further customization is desired, such as custom visualization modules,
 you can also set up a
