@@ -31,19 +31,16 @@ on every invocation.) Generally, you'll need to:
 *   In your `predict()` or `predict_minibatch()` function, build a feed dict and
     call `session.run` directly.
 
-For an example implementation using BERT, see
-[`text_similarity_demo.py`](http://google3/learning/vis/lit/examples/estimator/text_similarity_demo.py).
-
 Alternatively, you can export to a SavedModel and load this in an eager mode
 runtime. This leads to much simpler code (see
-[this example](../lit_nlp/examples/models/t5.py?l=72&rcl=378713625)),
+[this example](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/models/t5.py?l=72&rcl=378713625)),
 but may require changes to your SavedModel exporter in order to access model
 internals like embeddings, gradients, or attention.
 
 ### HuggingFace Transformers
 
 Many of the
-[open-source LIT examples](../lit_nlp/examples/) use
+[open-source LIT examples](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/) use
 HuggingFace Transformers via their TF2/Keras model classes. These give easy
 access to model internals such as embeddings, attention, and gradients, and the
 LIT wrappers for these support many interpretability methods - such as
@@ -60,13 +57,13 @@ the server, while the LIT `Model` implementation simply manages the RPC stub and
 handles format conversion and any additional pre- or post-processing.
 
 *   For a general-purpose interface to connect to another LIT server over HTTP,
-    see google3/third_party/py/lit_nlp/components/remote_model.py.
+    see https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/remote_model.py.
 
 ### Static predictions
 
 LIT works best when the model can be queried interactively, but this isn't
 always possible for all situations. The
-[`StaticPredictions`](../lit_nlp/components/static_preds.py)
+[`StaticPredictions`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/static_preds.py)
 class allows LIT to serve a set of pre-computed predictions by creating a
 "model" backed by a lookup table. This can be handy for quickly browsing data,
 while still retaining access to LIT's rich visualizations.
@@ -109,7 +106,7 @@ confusion matricies, and custom thresholding via the UI. Classification is
 implemented with the `MulticlassPreds` and `CategoryLabel` types.
 
 *   For a basic example on a binary sentiment task, see
-    google3/third_party/py/lit_nlp/examples/simple_tf2_demo.py.
+    https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/simple_tf2_demo.py.
 *   Models should define a `MulticlassPreds` field in their output spec with the
     `vocab=` attribute as the set of class labels, and for each example should
     return a vector of probabilities for each class.
@@ -120,7 +117,7 @@ implemented with the `MulticlassPreds` and `CategoryLabel` types.
     `MulticlassPreds` (most commonly, `null_idx=0`), and metrics such as
     precision, recall, and F1 will be computed for the remaining classes. For an
     example, see the
-    [comment toxicity model](../lit_nlp/examples/models/glue_models.py?l=518&rcl=386779180).
+    [comment toxicity model](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/models/glue_models.py?l=518&rcl=386779180).
 *   If `null_idx` is set and there is only one other class, the other class
     (often, class `1`) is treated as a positive class, and the LIT UI can be
     used to change the classification threshold. If `null_idx` is set and there
@@ -147,7 +144,7 @@ LIT supports multi-label tasks, when a model can label a single example with
 more than one label. Multi-label classification is implemented with the
 `SparseMultilabelPreds` and `SparseMultilabel` types.
 
-*   For a basic example on an image labeling task, see google3/third_party/py/lit_nlp/examples/image_demo.py.
+*   For a basic example on an image labeling task, see https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/image_demo.py.
 *   Models should define a `SparseMultilabelPreds` field in their output spec
     with the`vocab=` attribute as the set of class labels, and for each example
     should return a list of class score tuples. Each tuple contains two
@@ -179,7 +176,7 @@ or decoder.
     as `List[float]`) with `parent=` set to reference a `TextSegment` or
     `ReferenceTexts` field from the input.
 *   For modeling examples, see
-    google3/third_party/py/lit_nlp/examples/models/t5.py
+    https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/models/t5.py
 
 ![Generated Text Module](images/components/generation-results.png){style="max-width:600px"}
 
@@ -214,7 +211,7 @@ and otherwise to different parts of the input.
     [Dataset class documentation](./api.md#datasets) and the corresponding
     [Model](./api.md#models).
 *   For a more involved code example including per-token gradients, see
-    google3/third_party/py/lit_nlp/examples/glue_demo.py.
+    https://github.com/PAIR-code/lit/blob/main/glue_demo.py.
 
 ### Tabular data
 
@@ -224,7 +221,7 @@ types. LIT can be used as a replacement for the [What-If Tool](https://whatif-to
 containing a similar feature set but with more extensibility.
 
 *   For a demo using a penguin stats dataset/binary classification task, see
-    google3/third_party/py/lit_nlp/examples/penguin_demo.py.
+    https://github.com/PAIR-code/lit/blob/main/penguin_demo.py.
 
 ### Images
 
@@ -237,10 +234,10 @@ NOTE: We may transition images away from encded strings, moving to individual
 pixel color values. We will ensure we don't break existing checked-in code with
 such a change.
 
-*   See google3/third_party/py/lit_nlp/examples/datasets/open_images.py for a dataset
+*   See https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/datasets/open_images.py for a dataset
     containing images, including converting images to base64 encoded strings.
 *   For a demo of an image classifier, see
-    google3/third_party/py/lit_nlp/examples/image_demo.py.
+    https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/image_demo.py.
 
 ## Token-based Salience
 
@@ -362,7 +359,7 @@ An example spec would look like:
 
 For a more concrete example that also supports multiple segments with separate
 gradients, see our
-[BERT classifier demo model](../lit_nlp/examples/models/glue_models.py),
+[BERT classifier demo model](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/models/glue_models.py),
 or contact the LIT team for assistance.
 
 ### LIME
@@ -407,7 +404,7 @@ your model should, as part of the
 
     The model should be able to accept input images as numpy arrays in addition
     to accepting base64 URL encoded format. See
-    [mobilenet.py](../lit_nlp/examples/mobilenet.py)
+    [mobilenet.py](https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/mobilenet.py)
     for an example.
 
 A variety of image saliency techniques are implemented for models that return
@@ -745,19 +742,19 @@ customized for particular applications or domains.
 We also include a handful of off-the-shelf methods:
 
 *   The
-    [**scrambler**](../lit_nlp/components/scrambler.py)
+    [**scrambler**](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/scrambler.py)
     simply randomizes word order of the input.
 *   The
-    [**word replacer**](../lit_nlp/components/word_replacer.py)
+    [**word replacer**](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/word_replacer.py)
     makes simple substitutions, such as `great -> terrible`.
-*   [**HotFlip**](../lit_nlp/components/hotflip.py)
+*   [**HotFlip**](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/hotflip.py)
     ([Ebrahimi et al. 2017](https://arxiv.org/abs/1712.06751)) tries to find
     minimal token substitutions to change the model's prediction. Compatible
     with classification models (`MulticlassPreds`) or regression models
     (`RegressionScore`) via thresholding, and requires access to
     `TokenGradients` as well as a special `get_embedding_table()` method on the
     model class.
-*   [**Ablation Flip**](../lit_nlp/components/ablation_flip.py)
+*   [**Ablation Flip**](https://github.com/PAIR-code/lit/blob/main/lit_nlp/components/ablation_flip.py)
     is similar to HotFlip, but tries to change the prediction by selectively
     dropping tokens from the input. Unlike HotFlip, this does not require
     gradients or access to the embedding table and can work with any
