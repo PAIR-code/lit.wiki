@@ -14,9 +14,9 @@ https://pair-code.github.io/lit/demos/.
 
 --------------------------------------------------------------------------------
 
-## Classification {#classification .demo-section-header}
+## Classification
 
-### Sentiment and NLI {#glue .demo-header}
+### Sentiment and NLI
 
 **Hosted instance:** https://pair-code.github.io/lit/demos/glue.html \
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/glue_demo.py
@@ -45,7 +45,7 @@ https://pair-code.github.io/lit/demos/.
 Tip: check out a case study for this demo on the public LIT website:
 https://pair-code.github.io/lit/tutorials/sentiment
 
-### Multilingual (XNLI) {#xnli .demo-header}
+### Multilingual (XNLI)
 
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/xnli_demo.py
 
@@ -60,9 +60,9 @@ https://pair-code.github.io/lit/tutorials/sentiment
 
 --------------------------------------------------------------------------------
 
-## Regression / Scoring {#scoring .demo-section-header}
+## Regression / Scoring
 
-### Textual Similarity (STS-B) {#stsb .demo-header}
+### Textual Similarity (STS-B)
 
 **Hosted instance:** https://pair-code.github.io/lit/demos/glue.html?models=stsb&dataset=stsb_dev \
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/glue_demo.py
@@ -80,9 +80,9 @@ https://pair-code.github.io/lit/tutorials/sentiment
 
 --------------------------------------------------------------------------------
 
-## Sequence-to-Sequence {#seq2seq .demo-section-header}
+## Sequence-to-Sequence
 
-### Open-source T5 {#t5 .demo-header}
+### Open-source T5
 
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/t5_demo.py
 
@@ -102,9 +102,9 @@ https://pair-code.github.io/lit/tutorials/generation
 
 --------------------------------------------------------------------------------
 
-## Language Modeling {#lm .demo-section-header}
+## Language Modeling
 
-### BERT and GPT-2 {#bert .demo-header}
+### BERT and GPT-2
 
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/lm_demo.py
 
@@ -118,9 +118,9 @@ https://pair-code.github.io/lit/tutorials/generation
 
 --------------------------------------------------------------------------------
 
-## Structured Prediction {#structured .demo-section-header}
+## Structured Prediction
 
-### Gender Bias in Coreference {#coref .demo-header}
+### Gender Bias in Coreference
 
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/coref/coref_demo.py
 
@@ -139,9 +139,9 @@ https://pair-code.github.io/lit/tutorials/coref
 
 --------------------------------------------------------------------------------
 
-## Multimodal {#multimodal .demo-section-header}
+## Multimodal
 
-### Tabular Data: Penguin Classification {#penguin .demo-header}
+### Tabular Data: Penguin Classification
 
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/penguin_demo.py
 
@@ -154,7 +154,7 @@ https://pair-code.github.io/lit/tutorials/coref
     of examples to achieve specific fairness constraints, such as demographic
     parity.
 
-### Image Classification with MobileNet {#mobilenet .demo-header}
+### Image Classification with MobileNet
 
 **Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/image_demo.py
 
