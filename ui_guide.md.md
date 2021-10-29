@@ -17,7 +17,7 @@ display if they are applicable to the current model and dataset; for example,
 the module that shows classification results will only show if the model returns
 `MulticlassPreds`.
 
-![LIT overall UI](./images/lit-ui.png "LIT overall UI")
+![LIT overall UI](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-ui.png "LIT overall UI")
 
 In general, the module layout consists of two sections, a top section and a
 bottom section, separated by a draggable divider to control the height of each
