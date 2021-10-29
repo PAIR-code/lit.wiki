@@ -101,14 +101,11 @@ over data format, as well as browser-based uploads and downloads of the examples
 There is limited support for this via the settings (⚙️) menu. Select a dataset,
 and enter a path to load from:
 
-![Load data from the UI](./images/lit-load-data.png)
+![Load data from the UI](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-load-data.png)
 
 The supported format(s) depend on the dataset class; in most cases, the user
 should implement the `load()` method on their dataset class to handle the
 appropriate format.
-
-Note: please contact [lit-dev@](mailto:lit-dev@google.com) if you plan to use
-this feature, as the API may change in the future.
 
 ### Using components outside the LIT UI
 
