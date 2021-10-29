@@ -1,3 +1,5 @@
+*   [Home](./home.md)
+
 *   [Demos](./demos.md)
 
 *   [UI Guide](./ui_guide.md)
