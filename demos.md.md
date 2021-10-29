@@ -19,7 +19,7 @@ https://pair-code.github.io/lit/demos/.
 ### Sentiment and NLI {#glue .demo-header}
 
 **Hosted instance:** https://pair-code.github.io/lit/demos/glue.html \
-**Code:** ../lit_nlp/examples/glue_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/glue_demo.py
 
 *   Multi-task demo:
     *   Sentiment analysis as a binary classification task
@@ -47,7 +47,7 @@ https://pair-code.github.io/lit/tutorials/sentiment
 
 ### Multilingual (XNLI) {#xnli .demo-header}
 
-**Code:** ../lit_nlp/examples/xnli_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/xnli_demo.py
 
 *   [XNLI](https://cims.nyu.edu/~sbowman/xnli/) dataset translates a subset of
     MultiNLI into 14 different languages.
@@ -65,7 +65,7 @@ https://pair-code.github.io/lit/tutorials/sentiment
 ### Textual Similarity (STS-B) {#stsb .demo-header}
 
 **Hosted instance:** https://pair-code.github.io/lit/demos/glue.html?models=stsb&dataset=stsb_dev \
-**Code:** ../lit_nlp/examples/glue_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/glue_demo.py
 
 *   STS-B textual similarity task, predicting scores on a range from 0
     (unrelated) to 5 (very similar).
@@ -84,7 +84,7 @@ https://pair-code.github.io/lit/tutorials/sentiment
 
 ### Open-source T5 {#t5 .demo-header}
 
-**Code:** ../lit_nlp/examples/t5_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/t5_demo.py
 
 *   Supports HuggingFace TF2 (Keras) models as well as TensorFlow SavedModel
     formats.
@@ -106,7 +106,7 @@ https://pair-code.github.io/lit/tutorials/generation
 
 ### BERT and GPT-2 {#bert .demo-header}
 
-**Code:** ../lit_nlp/examples/lm_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/lm_demo.py
 
 *   Compare multiple BERT and GPT-2 models side-by-side on a variety of
     plain-text corpora.
@@ -122,7 +122,7 @@ https://pair-code.github.io/lit/tutorials/generation
 
 ### Gender Bias in Coreference {#coref .demo-header}
 
-**Code:** ../lit_nlp/examples/coref/coref_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/coref/coref_demo.py
 
 *   Gold-mention coreference model, trained on
     [OntoNotes](https://catalog.ldc.upenn.edu/LDC2013T19).
@@ -143,7 +143,7 @@ https://pair-code.github.io/lit/tutorials/coref
 
 ### Tabular Data: Penguin Classification {#penguin .demo-header}
 
-**Code:** ../lit_nlp/examples/penguin_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/penguin_demo.py
 
 *   Binary classification on
     [penguin dataset](https://www.tensorflow.org/datasets/catalog/penguins).
@@ -156,7 +156,7 @@ https://pair-code.github.io/lit/tutorials/coref
 
 ### Image Classification with MobileNet {#mobilenet .demo-header}
 
-**Code:** google3/third_party/py/lit_nlp/examples/image_demo.py
+**Code:** https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/image_demo.py
 
 *   Classification on ImageNet labels using a MobileNet model.
 *   Showing using of LIT on image data.
