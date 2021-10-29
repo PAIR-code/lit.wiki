@@ -16,7 +16,7 @@ can use through their own demo binaries or via Colab.
 The components can also be used as regular Python classes without starting a
 server; see [below](#using-components-outside-lit) for details.
 
-![LIT system overview](./images/lit-system-diagram.svg)
+![LIT system overview](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-system-diagram.svg)
 
 The LIT backend serves models, data, and interpretability components, each of
 which is a Python class implementing a minimal API and relying on the
@@ -517,7 +517,7 @@ For example, the following spec:
 
 will give this form to configure backtranslation:
 
-![Backtranslation Config Form](./images/api/backtranslation-form-example.png){style="max-width:400px"}
+![Backtranslation Config Form](https://github.com/PAIR-code/lit/blob/main/documentation/images/api/backtranslation-form-example.png){style="max-width:400px"}
 
 Currently `config_spec()` is supported only for generators and salience methods,
 though any component can support the `config` argument to its `run()` method,
