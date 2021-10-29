@@ -36,23 +36,23 @@ which modules to render).
 ### Bootstrapping
 
 The LIT app bootstrapping takes place in two steps: First, the served
-[`index.html`](../lit_nlp/client/static/index.html)
+[`index.html`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/static/index.html)
 page contains a single web component for the
-[`<lit-app>`](../lit_nlp/client/core/lit_app.ts).
+[`<lit-app>`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/core/lit_app.ts).
 This component is responsible for the overall layout of the app, including the
 toolbar, footer, and the
-[`<lit-modules>`](../lit_nlp/client/core/modules.ts)
+[`<lit-modules>`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/core/modules.ts)
 component. The `<lit-modules>` component is responsible for actually laying out
 and rendering the various `LitModule` components, a process about which we'll go
 into greater detail later.
 
 The JS bundle entry point is
-[`main.ts`](../lit_nlp/client/default/main.ts), which
+[`main.ts`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/default/main.ts), which
 first imports the loaded, the `<lit-app>` web component is declared, and
 attaches itself to the DOM, waiting for the app to be initialized.
 
 The second step is kicking off app initialization. The
-[`LitApp`](../lit_nlp/client/core/app.ts) singleton
+[`LitApp`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/core/app.ts) singleton
 class is provided with a layout declaring which `LitModule` components to use,
 then builds the app services and kicks off app initialization and loading data.
 
@@ -87,19 +87,19 @@ const layout: LitComponentLayout = {
 ```
 
 The full layouts are defined in
-[`layout.ts`](../lit_nlp/client/default/layout.ts). To
+[`layout.ts`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/default/layout.ts). To
 use a specific layout for a given LIT instance, pass the key (e.g., "simple" or
 "mlm") in as a server flag when initializing LIT(`--layout=<layout>`). The
 layout can be set on-the-fly a URL param (the url param overrides the server
 flag).
 
 The actual layout of components in
-[`<lit-modules>`](../lit_nlp/client/core/modules.ts)
+[`<lit-modules>`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/core/modules.ts)
 can be different than the simple declared layout, since the visibility of
 modules depends on a number of factors, including the user-chosen visibility and
 whether or not specific modules show multiple copies per selected model. This
 actual layout is computed in
-[`modules_service`](../lit_nlp/client/services/modules_service.ts).
+[`modules_service`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/services/modules_service.ts).
 
 ### Initialization
 
@@ -114,7 +114,7 @@ starting the initial load of data from the server. This process consists of:
 ## Modules (LitModule)
 
 The
-[`LitModule`](../lit_nlp/client/core/lit_module.ts)
+[`LitModule`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/core/lit_module.ts)
 is the base class from which all module components derive. It provides a number
 of convenience methods for handling common update / data loading patterns. Each
 LIT Module also requires a few static methods by convention, responsible for
@@ -196,24 +196,24 @@ instances of this module, each responsible for a different model.
 
 _Note: there are additional static attributes which control module behavior; see
 the
-[`LitModule`](../lit_nlp/client/core/lit_module.ts)
+[`LitModule`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/core/lit_module.ts)
 base class for full definitions._
 
 Styles are also declared with a static get method (4), following the lit-element
 convention. These styles can be built using the lit-element `css` template
 function, or by importing a separate .css file. Styles can be shared between
 components by importing a shared styles .css file (for instance,
-[`shared_styles.css`](../lit_nlp/client/lib/shared_styles.css))
+[`shared_styles.css`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/lib/shared_styles.css))
 
 Services are used by requesting them from the LitApp `app` singleton class (5).
 This can be thought of as a super-simple dependency injection system, and allows
 for much easier stubbing / mocking of services in testing. We request the
-[`colorService`](../lit_nlp/client/services/color_service.ts)
+[`colorService`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/services/color_service.ts)
 here, but the base `LitModule` class initializes the most common services
-([`apiService`](../lit_nlp/client/services/api_service.ts),
-[`appState`](../lit_nlp/client/services/state_service.ts),
+([`apiService`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/services/api_service.ts),
+[`appState`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/services/state_service.ts),
 and
-[`selectionService`](../lit_nlp/client/services/selection_service.ts))
+[`selectionService`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/services/selection_service.ts))
 for us automatically.
 
 The `LitModule` must also provide a static `checkModule` (11) method, which
@@ -313,14 +313,14 @@ reconciliation of what needs to be updated per render.
 
 *   For new modules, in most cases you should implement two
     classes: one module (subclassing
-    [`LitModule`](../lit_nlp/client/core/lit_module.ts))
+    [`LitModule`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/core/lit_module.ts))
     that interfaces with the LIT framework, and another element which subclasses
     `LitElement`, `MobxLitElement`, or preferably,
-    [`ReactiveElement`](../lit_nlp/client/lib/elements.ts?),
+    [`ReactiveElement`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/lib/elements.ts?),
     and implements self-contained visualization code. For an example, see
-    [modules/annotated_text_module.ts](../lit_nlp/client/modules/annotated_text_module.ts)
+    [modules/annotated_text_module.ts](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/modules/annotated_text_module.ts)
     and
-    [elements/annotated_text_vis.ts](../lit_nlp/client/elements/annotated_text_vis.ts).
+    [elements/annotated_text_vis.ts](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/elements/annotated_text_vis.ts).
 
 *   On supported components (`ReactiveElement` and `LitModule`), use
     `this.react()` or `this.reactImmediately()` instead of registering reactions
@@ -329,7 +329,7 @@ reconciliation of what needs to be updated per render.
     mode).
 
 *   Use
-    [shared styles](../lit_nlp/client/lib/shared_styles.css)
+    [shared styles](https://github.com/PAIR-code/lit/blob/main/lit_nlp/client/lib/shared_styles.css)
     when possible.
 
 ## Development Tips (open-source)
@@ -359,10 +359,10 @@ source from the build output.
 If you're modifying the Python backend, there is experimental support for
 hot-reloading the LIT application logic (`app.py`) and some dependencies without
 needing to re-load models or datasets. See
-[`dev_server.py`](../lit_nlp/dev_server.py) for details.
+[`dev_server.py`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/dev_server.py) for details.
 
 You can use the `--data_dir` flag (see
-[`server_flags.py`](../lit_nlp/server_flags.py) to save the predictions cache to
+[`server_flags.py`](https://github.com/PAIR-code/lit/blob/main/lit_nlp/server_flags.py) to save the predictions cache to
 disk, and automatically re-load it on a subsequent run. In conjunction with
 `--warm_start`, you can use this to avoid re-running inference during
 development - though if you modify the model at all, you should be sure to
