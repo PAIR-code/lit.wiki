@@ -81,7 +81,7 @@ The settings dialog also contains controls switching the layout of the tool.
 This can help de-clutter the UI when analysis doesn't require all of the
 compatible modules that LIT contains.
 
-![LIT global settings](./images/lit-settings.png "LIT global settings")<!-- DO NOT REMOVE {width="600"} -->
+![LIT global settings](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-settings.png "LIT global settings")<!-- DO NOT REMOVE {width="600"} -->
 
 ### Main Toolbar
 
@@ -143,7 +143,7 @@ duplicated to allow easy comparison across two models. Other modules, such the
 *Embeddings* and *Metrics* modules are updated to show information from all
 models.
 
-![LIT model comparison](./images/lit-model-compare.png "LIT model comparison")
+![LIT model comparison](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-model-compare.png "LIT model comparison")
 
 ## Comparing Datapoints
 
@@ -159,7 +159,7 @@ reference datapoint and one showing the primary selected datapoint.
 This allows for easy comparison of model results on a datapoint to any generated
 counterfactual datapoints, or any other datapoint from the loaded dataset.
 
-![LIT datapoint comparison](./images/lit-datapoint-compare.png "LIT datapoint comparison")
+![LIT datapoint comparison](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-datapoint-compare.png "LIT datapoint comparison")
 
 ## Slices
 
@@ -180,7 +180,7 @@ create two slices: one named "interesting label:0" for datapoints with their
 label set to 0, and one named "interesting label:1" for those with their label
 set to "1".
 
-![LIT slice controls](./images/lit-slices.png "LIT slice controls")
+![LIT slice controls](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-slices.png "LIT slice controls")
 
 ## URL Sharing
 
@@ -209,7 +209,7 @@ addition to predictions, the embedding projector will show all datapoints by
 their embeddings projected down to 3 dimentions. This is useful for exploring
 and understanding clusters of datapoints.
 
-![LIT embeddings](./images/lit-embeddings.png "LIT embeddings")<!-- DO NOT REMOVE {width="500"} -->
+![LIT embeddings](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-embeddings.png "LIT embeddings")<!-- DO NOT REMOVE {width="500"} -->
 
 The specific embedding used to generate the projection can be selected in a
 dropdown, along with the method of projection (either UMAP or PCA). An
@@ -261,7 +261,7 @@ The below data table shows one sorted by the "label" field, with the "passage"
 field being filtered to only those datapoints that contain the word "sound" in
 them.
 
-![LIT data table](./images/lit-datatable.png "LIT data table")<!-- DO NOT REMOVE {width="500"} -->
+![LIT data table](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-datatable.png "LIT data table")<!-- DO NOT REMOVE {width="500"} -->
 
 ### Datapoint Editor
 
@@ -312,7 +312,7 @@ with "terrible" in the input "this movie is good", then you probably want to
 change the ground truth sentiment of that datapoint from 1 to 0 before you add
 it to your dataset for analysis.
 
-![LIT datapoint generator](./images/lit-datapoint-generator.png "LIT datapoint generator")
+![LIT datapoint generator](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-datapoint-generator.png "LIT datapoint generator")
 
 ### Metrics Table
 
@@ -337,7 +337,7 @@ The below screenshot shows the metrics table with metrics for the entire
 dataset, for the dataset faceted into datapoints with label 0 and with label 1,
 and also for two named slices that have been created by a user.
 
-![LIT metrics](./images/lit-metrics.png "LIT metrics")
+![LIT metrics](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-metrics.png "LIT metrics")
 
 ### Confusion Matrix
 
@@ -357,7 +357,7 @@ way, the confusion matrix module can be used to select points of interest, such
 as all false positives in a binary classification task, or all datapoints where
 two models being compared disagree on classification.
 
-![LIT confusion matrix](./images/lit-conf-matrix.png "LIT confusion matrix")
+![LIT confusion matrix](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-conf-matrix.png "LIT confusion matrix")
 
 ### Scalars
 
@@ -390,7 +390,7 @@ The below screenshot shows this module for a binary classification task where
 the positive classification threshold has been changed and the datapoints near
 the decision boundary have been selected for further analysis.
 
-![LIT prediction scores](./images/lit-pred-score.png "LIT prediction scores")<!-- DO NOT REMOVE {width="500"} -->
+![LIT prediction scores](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-pred-score.png "LIT prediction scores")<!-- DO NOT REMOVE {width="500"} -->
 
 ### Model Output
 
@@ -400,13 +400,13 @@ performed. For a simple classification task, it will show the class scores from
 the model, the predicted class, and, if ground truth is available in the
 dataset, it will also show the ground truth classification.
 
-![LIT classification results](./images/lit-classification-results.png "LIT classification results")
+![LIT classification results](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-classification-results.png "LIT classification results")
 
 For structured prediction tasks like span labeling, a span graph module can
 display all tagged spans returned by the model, along with a visualization of
 the ground truth spans if one is available in the dataset.
 
-![LIT structured prediction](./images/lit-structured-prediction.png "LIT structured prediction")<!-- DO NOT REMOVE {width="800"} -->
+![LIT structured prediction](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-structured-prediction.png "LIT structured prediction")<!-- DO NOT REMOVE {width="800"} -->
 
 ### Salience Maps
 
@@ -426,7 +426,7 @@ unchecked, the calculation isn't made until it is checked. This can be valuable
 so that expensive, long-running saliency calculations (such as LIME) aren't
 performed on every datapoint selection, but only when explicitly asked for.
 
-![LIT saliency maps](./images/lit-salience.png "LIT saliency maps")
+![LIT saliency maps](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-salience.png "LIT saliency maps")
 
 ### Counterfactual Explanation
 
@@ -453,7 +453,7 @@ The screenshot below shows a selection of datapoint of interest along with a set
 of counterfactuals created from it in the data table, along with the
 counterfactual explanation results generated from this selection.
 
-![LIT counterfactual explanation](./images/lit-counterfactual-explanation.png "LIT counterfactual explanation")
+![LIT counterfactual explanation](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-counterfactual-explanation.png "LIT counterfactual explanation")
 
 ### Attention
 
@@ -463,7 +463,7 @@ Dropdowns allow you to select which layer and attention head is being
 visualized. Line opacity is controlled by the magnitude of the attention between
 those tokens.
 
-![LIT attention](./images/lit-attention.png "LIT attention")
+![LIT attention](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-attention.png "LIT attention")
 
 ## User Journeys
 
@@ -487,7 +487,7 @@ depression-era gangster movie.”, while replacing “ultimate” to get “It�
 worst depression-era gangster movie.” elicits a mildly positive score from our
 model.
 
-![Sentiment analysis](./images/lit-sentiment-analysis.png "Sentiment analysis")<!-- DO NOT REMOVE {width="500"} -->
+![Sentiment analysis](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-sentiment-analysis.png "Sentiment analysis")<!-- DO NOT REMOVE {width="500"} -->
 
 ### Gender Bias in Coreference
 
@@ -511,7 +511,7 @@ stereotype - e.g. when the answer is the occupation term, male pronouns are
 correctly resolved 83% of the time, compared to female pronouns only 37.5% of
 the time (screenshot section (c)).
 
-![Winogender analysis](./images/lit-winogender.png "Winogender analysis")<!-- DO NOT REMOVE {width="500"} -->
+![Winogender analysis](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-winogender.png "Winogender analysis")<!-- DO NOT REMOVE {width="500"} -->
 
 ### Debugging Text Generation
 
@@ -533,4 +533,4 @@ We see that the words “captain” and “former” appear 34 and 16 times in t
 examples–along with 3 occurrences of “replaced by” (screenshot section (e)),
 suggesting a strong prior toward our erroneous phrase.
 
-![LIT sequence-to-sequence analysis](./images/lit-s2s-journey.png "LIT sequence-to-sequence analysis")<!-- DO NOT REMOVE {width="500"} -->
+![LIT sequence-to-sequence analysis](https://github.com/PAIR-code/lit/blob/main/documentation/images/lit-s2s-journey.png "LIT sequence-to-sequence analysis")<!-- DO NOT REMOVE {width="500"} -->
