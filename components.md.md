@@ -249,7 +249,7 @@ gradient-based methods as well as black-box techniques like LIME that don't
 require any access to model internals. Output is rendered in the Salience Maps
 module in the LIT UI, which allows for comparison of multiple methods at once:
 
-![Salience Map Module](./images/components/salience-map.png){style="max-width:600px"}
+![Salience Map Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/salience-map.png){style="max-width:600px"}
 
 For a demo with a BERT-based classifier, see https://pair-code.github.io/lit/demos/glue.html and navigate to the
 "Explanations" tab.
@@ -378,7 +378,7 @@ slow as it requires many evaluations of the model. Additionally, LIME can be
 noisy on longer inputs, as there are more tokens to ablate. To compensate, you
 can increase the number of samples:
 
-![LIME configuration options](./images/components/lime-options.png){style="max-width:600px"}
+![LIME configuration options](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/lime-options.png){style="max-width:600px"}
 
 LIME works out-of-the-box with any classification (`MulticlassPreds`) or
 regression/scoring (`RegressionScore`) model.
@@ -424,7 +424,7 @@ through the `ImageSalience` type.
 LIT can display a visualization of attention heads from transformers and other
 models:
 
-![Attention Visualization](./images/components/attention.png){style="max-width:400px"}
+![Attention Visualization](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/attention.png){style="max-width:400px"}
 
 To enable this, your model should return one or more fields of the type
 `AttentionHeads`, with values as arrays of shape `<float>[num_heads, num_tokens,
@@ -457,7 +457,7 @@ visualize the latent space of your model, in order to find clusters or patterns
 in the data. [UMAP](https://umap-learn.readthedocs.io/en/latest/) and PCA are
 both supported as projection techniques.
 
-![Embedding Projector](./images/components/embeddings.png){style="max-width:500px"}
+![Embedding Projector](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/embeddings.png){style="max-width:500px"}
 
 The plot can be panned, zoomed, and rotated, and you can click a point to select
 an example, or shift-click to select a group. You can also use LIT's global
@@ -478,7 +478,7 @@ present in the model output and input data. Metrics can be computed on the whole
 dataset, a selected subset, or on facets defined by particular features. For
 example, we could facet by class label:
 
-![Metrics Table](./images/components/metrics-table.png)
+![Metrics Table](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/metrics-table.png)
 
 To try this out, see https://pair-code.github.io/lit/demos/glue.html and navigate to the "Performance" tab.
 
@@ -517,7 +517,7 @@ between different categorical features. You can click cells or row/column
 headers to select a subset of examples, which is useful for intersectional
 analysis.
 
-![Confusion Matrix](./images/components/confusion-matrix.png){style="max-width:600px"}
+![Confusion Matrix](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/confusion-matrix.png){style="max-width:600px"}
 
 To try this out, see https://pair-code.github.io/lit/demos/glue.html and navigate to the "Performance" tab.
 
@@ -530,7 +530,7 @@ LIT includes scatterplots for scalar features, including plain scalars (`Scalar`
 or `RegressionScore`) as well as per-class probabilities from classification
 output (`MulticlassPreds`).
 
-![Scalar Plot Module](./images/components/scalars-sst2.png)
+![Scalar Plot Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/scalars-sst2.png)
 
 You can click individual points to select them, or drag to select all examples
 in a range of scores - for example, to find examples near the decision boundary.
@@ -579,7 +579,7 @@ is also equal opporitunity, which attempts to equalize for each subset the
 percentage of positive predictions among those datapoints with a positive ground
 truth label.
 
-![Binary Classifier Thresholds Module](./images/components/lit-thresholder.png)
+![Binary Classifier Thresholds Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/lit-thresholder.png)
 
 ### Partial Dependence Plots
 
@@ -603,7 +603,7 @@ effect of that feature on model output, given the datapoints chosen.
 If no datapoints are selected, then the calculations are done across all
 datapoints, giving a global view of feature effects.
 
-![Partial Dependence Plots Module](./images/components/lit-pdps.png){style="max-width:400px"}
+![Partial Dependence Plots Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/lit-pdps.png){style="max-width:400px"}
 
 ## TCAV
 
@@ -637,11 +637,11 @@ needed
 For this example, we select all examples containing the word 'humor' in the data
 table.
 
-![Data table - select examples](./images/components/tcav-search-examples.png){style="max-width:400px"}
+![Data table - select examples](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-search-examples.png){style="max-width:400px"}
 
 2.) Next, name the slice and click 'Create slice'.
 
-![Slice](./images/components/tcav-create-slice.png){style="max-width:280px"}
+![Slice](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-create-slice.png){style="max-width:280px"}
 
 3.) Finally, navigate to the TCAV tab, select the newly created slice, and click
 'Run TCAV'.
@@ -651,7 +651,7 @@ random splits of examples in the rest of the dataset. Alternatively, selecting a
 second 'negative' slice would initiate relative TCAV, which compares the
 selected slice's examples against those in the negative slice.
 
-![TCAV1](./images/components/tcav-select-slice.png){style="max-width:800px"}
+![TCAV1](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-select-slice.png){style="max-width:800px"}
 
 When the run is complete (usually after a few seconds), the results are
 displayed in the table. In this example, the TCAV score is ~0.8, which is higher
@@ -660,7 +660,7 @@ represents 'null hypothesis', calculated with random concepts.) From this, we
 gather that the humor concept positively influences the prediction class 1, or
 positive sentiment.
 
-![TCAV2](./images/components/tcav-results-table.png){style="max-width:800px"}
+![TCAV2](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-results-table.png){style="max-width:800px"}
 
 ### Statistical Significance
 
@@ -711,27 +711,27 @@ components.
 
 Examples can be edited manually in the Datapoint Editor module:
 
-![Manual Edit in the Datapoint Editor](./images/components/manual-edit.png){style="max-width:400px"}
+![Manual Edit in the Datapoint Editor](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/manual-edit.png){style="max-width:400px"}
 
 The "Add and Compare" button can be used to enter comparison mode, which will
 automatically "pin" the original example as a reference selection. Many LIT
 modules will automatically duplicate to show the predictions on this example
 side-by-side with the original. For example:
 
-![Side-by-Side](./images/components/side-by-side-salience.png)
+![Side-by-Side](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/side-by-side-salience.png)
 
 You can also use the toolbar controls to enter comparison mode. LIT also keeps
 track of the relationship between examples, and you can use the pair selection
 controls to cycle through the available (original, edited) examples:
 
-![Pair Selection Controls](./images/components/pair-selection.png){style="max-width:700px"}
+![Pair Selection Controls](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/pair-selection.png){style="max-width:700px"}
 
 ### Generators
 
 The **Generator Module** supports automatic generation of counterfactuals
 through a variety of plug-in components:
 
-![Generator Module](./images/components/generator-module.png)
+![Generator Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/generator-module.png)
 
 Semantically, generators are Python classes which take one or more input
 examples and return a new set of transformed examples. This can include simple
