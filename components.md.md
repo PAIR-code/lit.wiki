@@ -124,7 +124,7 @@ implemented with the `MulticlassPreds` and `CategoryLabel` types.
     are more than two classes, a "margin" can be set which acts as a bias (in
     log space) for the negative class.
 
-![Classification Results Module](images/components/classification-results.png){style="max-width:600px"}
+![Classification Results Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/classification-results.png)
 
 ### Regression / Scoring
 
@@ -178,7 +178,7 @@ or decoder.
 *   For modeling examples, see
     https://github.com/PAIR-code/lit/blob/main/lit_nlp/examples/models/t5.py
 
-![Generated Text Module](images/components/generation-results.png){style="max-width:600px"}
+![Generated Text Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/generation-results.png)
 
 ### Span Labeling and Structured Prediction
 
@@ -198,7 +198,7 @@ interactive visualizations.
 *   Experimentally, byte-based annotations are supported via the
     `MultiSegmentAnnotations` type.
 
-![Structured Predictions Module](images/components/structured-preds.png){style="max-width:400px"}
+![Structured Predictions Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/structured-preds.png){style="max-width:400px"}
 
 ### Multiple input segments
 
@@ -246,7 +246,7 @@ gradient-based methods as well as black-box techniques like LIME that don't
 require any access to model internals. Output is rendered in the Salience Maps
 module in the LIT UI, which allows for comparison of multiple methods at once:
 
-![Salience Map Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/salience-map.png){style="max-width:600px"}
+![Salience Map Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/salience-map.png)
 
 For a demo with a BERT-based classifier, see https://pair-code.github.io/lit/demos/glue.html and navigate to the
 "Explanations" tab.
@@ -375,7 +375,7 @@ slow as it requires many evaluations of the model. Additionally, LIME can be
 noisy on longer inputs, as there are more tokens to ablate. To compensate, you
 can increase the number of samples:
 
-![LIME configuration options](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/lime-options.png){style="max-width:600px"}
+![LIME configuration options](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/lime-options.png)
 
 LIME works out-of-the-box with any classification (`MulticlassPreds`) or
 regression/scoring (`RegressionScore`) model.
@@ -421,7 +421,7 @@ through the `ImageSalience` type.
 LIT can display a visualization of attention heads from transformers and other
 models:
 
-![Attention Visualization](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/attention.png){style="max-width:400px"}
+![Attention Visualization](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/attention.png)
 
 To enable this, your model should return one or more fields of the type
 `AttentionHeads`, with values as arrays of shape `<float>[num_heads, num_tokens,
@@ -454,7 +454,7 @@ visualize the latent space of your model, in order to find clusters or patterns
 in the data. [UMAP](https://umap-learn.readthedocs.io/en/latest/) and PCA are
 both supported as projection techniques.
 
-![Embedding Projector](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/embeddings.png){style="max-width:500px"}
+![Embedding Projector](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/embeddings.png)
 
 The plot can be panned, zoomed, and rotated, and you can click a point to select
 an example, or shift-click to select a group. You can also use LIT's global
@@ -514,7 +514,7 @@ between different categorical features. You can click cells or row/column
 headers to select a subset of examples, which is useful for intersectional
 analysis.
 
-![Confusion Matrix](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/confusion-matrix.png){style="max-width:600px"}
+![Confusion Matrix](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/confusion-matrix.png)
 
 To try this out, see https://pair-code.github.io/lit/demos/glue.html and navigate to the "Performance" tab.
 
@@ -600,7 +600,7 @@ effect of that feature on model output, given the datapoints chosen.
 If no datapoints are selected, then the calculations are done across all
 datapoints, giving a global view of feature effects.
 
-![Partial Dependence Plots Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/lit-pdps.png){style="max-width:400px"}
+![Partial Dependence Plots Module](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/lit-pdps.png)
 
 ## TCAV
 
@@ -634,11 +634,11 @@ needed
 For this example, we select all examples containing the word 'humor' in the data
 table.
 
-![Data table - select examples](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-search-examples.png){style="max-width:400px"}
+![Data table - select examples](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-search-examples.png)
 
 2.) Next, name the slice and click 'Create slice'.
 
-![Slice](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-create-slice.png){style="max-width:280px"}
+![Slice](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-create-slice.png)
 
 3.) Finally, navigate to the TCAV tab, select the newly created slice, and click
 'Run TCAV'.
@@ -648,7 +648,7 @@ random splits of examples in the rest of the dataset. Alternatively, selecting a
 second 'negative' slice would initiate relative TCAV, which compares the
 selected slice's examples against those in the negative slice.
 
-![TCAV1](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-select-slice.png){style="max-width:800px"}
+![TCAV1](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-select-slice.png)
 
 When the run is complete (usually after a few seconds), the results are
 displayed in the table. In this example, the TCAV score is ~0.8, which is higher
@@ -657,7 +657,7 @@ represents 'null hypothesis', calculated with random concepts.) From this, we
 gather that the humor concept positively influences the prediction class 1, or
 positive sentiment.
 
-![TCAV2](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-results-table.png){style="max-width:800px"}
+![TCAV2](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/tcav-results-table.png)
 
 ### Statistical Significance
 
@@ -708,7 +708,7 @@ components.
 
 Examples can be edited manually in the Datapoint Editor module:
 
-![Manual Edit in the Datapoint Editor](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/manual-edit.png){style="max-width:400px"}
+![Manual Edit in the Datapoint Editor](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/manual-edit.png)
 
 The "Add and Compare" button can be used to enter comparison mode, which will
 automatically "pin" the original example as a reference selection. Many LIT
@@ -721,7 +721,7 @@ You can also use the toolbar controls to enter comparison mode. LIT also keeps
 track of the relationship between examples, and you can use the pair selection
 controls to cycle through the available (original, edited) examples:
 
-![Pair Selection Controls](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/pair-selection.png){style="max-width:700px"}
+![Pair Selection Controls](https://github.com/PAIR-code/lit/blob/main/documentation/images/components/pair-selection.png)
 
 ### Generators
 
